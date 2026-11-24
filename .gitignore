@@ -1,6 +1,16 @@
+# gleam-br & agents
+Mnesia.nonode@nohost/
+
+*.log
+*.dets
+*.siz
+*.idx
+*.log.*
+*.so
+*.dll
 *.beam
 *.ez
-/build
+build/
 erl_crash.dump
 
 # dependencies (bun install)

@@ -1,6 +1,6 @@
 name = "gbr_msal"
-version = "1.0.0-alpha"
-target = "javascript"
+version = "1.0.0"
+gleam = ">= 1.19.0"
 
 description = "Gleam Microsoft Authorization Library by @gleam-br"
 repository = { type = "github", user = "gleam-br", repo = "gbr_msal" }
@@ -17,8 +17,9 @@ pages = [
 ]
 
 [dependencies]
-gleam_stdlib = "~> 0.69"
+gleam_stdlib = "~> 1.0"
 gleam_javascript = "~> 1.0"
+gleam_json = "~> 3.1"
 
 [dev-dependencies]
-gleeunit = "~> 1.9"
+gleeunit = "~> 1.11"

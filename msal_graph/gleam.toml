@@ -1,0 +1,12 @@
+name = "gbr_msal_graph"
+version = "1.0.0"
+gleam = ">= 1.19.0"
+description = "Agnostic Microsoft Graph client for Gleam (server-side)"
+licences = ["Apache-2.0"]
+
+[dependencies]
+gleam_stdlib = "~> 1.0"
+gleam_json = "~> 3.1"
+
+[dev-dependencies]
+gleeunit = "~> 1.11"
