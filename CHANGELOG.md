@@ -13,6 +13,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Add gh workflow changelog and templates by @salespaulo
 
 ### Changed
+- Merge branch 'main' of github.com:gleam-br/gbr_msal by @salespaulo
+- Update changelog by @github-actions[bot]
 - Update changelog by @github-actions[bot]
 - Upgrade gh action/checkout@6 by @salespaulo
 - Format gleam.toml deps, targets and metadata by @salespaulo
@@ -20,6 +22,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Doc add roadmap p/ corrigir links no hex docs by @salespaulo
 
 ### Fixed
+- Git action test by @salespaulo
 - Fix duplicate gitignore and editorconfig by @salespaulo
 
 ## New Contributors
