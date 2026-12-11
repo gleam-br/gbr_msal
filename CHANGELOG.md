@@ -8,10 +8,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- Msal_graph server-side auth by @salespaulo
 - Add pages to documentation section by @salespaulo
 - Add gh workflow changelog and templates by @salespaulo
 
 ### Changed
+- Update changelog by @github-actions[bot]
 - Upgrade gh action/checkout@6 by @salespaulo
 - Format gleam.toml deps, targets and metadata by @salespaulo
 - Doc add roadmap check :) by @salespaulo
@@ -20,6 +22,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 - Fix duplicate gitignore and editorconfig by @salespaulo
 
+## New Contributors
+* @github-actions[bot] made their first contribution
 ## [1.0.0] - 2025-11-13
 
 ### Added
