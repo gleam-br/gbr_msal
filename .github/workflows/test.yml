@@ -11,14 +11,25 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: erlef/setup-beam@v1
+      - name: Checkout do código
+        uses: actions/checkout@v6
+
+      - name: Configurar Erlang e Gleam
+        uses: erlef/setup-beam@v1
         with:
           otp-version: "28"
           gleam-version: "1.13.0"
           rebar3-version: "3"
-          # elixir-version: "1"
-      - run: cd msal_browser
-      - run: gleam deps download
-      - run: gleam test
-      - run: gleam format --check src test
+      - name: MSAL Browser Baixar dependências, rodar testes e verificar formatação
+        run: |
+          cd msal_browser
+          gleam deps download
+          gleam test
+          gleam format --check src test
+
+      - name: MSAL Graph Baixar dependências, rodar testes e verificar formatação
+        run: |
+          cd msal_graph
+          gleam deps download
+          gleam test
+          gleam format --check src test
