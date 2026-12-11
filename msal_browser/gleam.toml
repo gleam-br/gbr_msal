@@ -1,9 +1,9 @@
 name = "gbr_msal"
-version = "1.0.0"
+version = "1.0.1"
 target = "javascript"
 
 description = "Gleam Microsoft Authorization Library by @gleam-br"
-repository = { type = "github", user = "gleam-br", repo = "gbr_msal" }
+repository = { type = "github", user = "gleam-br", repo = "gbr_msal", path = "msal_browser" }
 licences = ["Apache-2.0"]
 links = []
 
